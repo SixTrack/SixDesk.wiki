@@ -2,8 +2,8 @@
 
 Welcome!
 
-# Clone github repository into existing tree
-    cd ~/w8
+# Add repository into existing tree
+    cd ~/w1
     rm -fr .git
     git init
     git remote add origin git@github.com:SixTrack/SixDesk.git
